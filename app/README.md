@@ -37,6 +37,7 @@ Then open the URL printed in the terminal (default
 - [`app.py`](app.py) - Gradio Blocks app and validation logic.
 - [`requirements.txt`](requirements.txt): extra dependencies for Hugging Face
   Spaces. It must not list `gradio`, because Spaces installs the version in
-  `sdk_version` above. That version must match the `gradio` pin in the `app`
-  group of `pyproject.toml` (CI checks this). Local development should use
-  `uv sync --group app` instead so that the in-repo source of `bcql_py` is used.
+  `sdk_version` above. The sync workflow sets `sdk_version` to the `gradio`
+  pin in the `app` group of `pyproject.toml` before every upload. Local
+  development should use `uv sync --group app` instead so that the in-repo
+  source of `bcql_py` is used.
