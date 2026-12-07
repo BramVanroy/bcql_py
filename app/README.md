@@ -4,7 +4,7 @@ emoji: 🔎
 colorFrom: indigo
 colorTo: blue
 sdk: gradio
-sdk_version: "6.13.0"
+sdk_version: "6.32.0"
 app_file: app.py
 pinned: false
 license: apache-2.0
@@ -35,6 +35,8 @@ Then open the URL printed in the terminal (default
 ## Files
 
 - [`app.py`](app.py) - Gradio Blocks app and validation logic.
-- [`requirements.txt`](requirements.txt) - Pinned dependencies used by Hugging
-  Face Spaces. Local development should use `uv sync --group app` instead so
-  that the in-repo source of `bcql_py` is used.
+- [`requirements.txt`](requirements.txt): extra dependencies for Hugging Face
+  Spaces. It must not list `gradio`, because Spaces installs the version in
+  `sdk_version` above. That version must match the `gradio` pin in the `app`
+  group of `pyproject.toml` (CI checks this). Local development should use
+  `uv sync --group app` instead so that the in-repo source of `bcql_py` is used.
