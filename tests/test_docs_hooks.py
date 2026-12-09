@@ -25,7 +25,7 @@ def _load_hooks_module() -> ModuleType:
 
 
 _HOOKS = _load_hooks_module()
-_REPO_URL = "https://github.com/BramVanroy/bcql_py"
+_REPO_URL = "https://github.com/BramVanroy/bcql-py"
 
 
 class TestSourceLinkRewriting:
@@ -47,7 +47,7 @@ class TestSourceLinkRewriting:
         rendered = _HOOKS.on_page_content(html, config={"repo_url": _REPO_URL})
 
         assert (
-            'href="https://github.com/BramVanroy/bcql_py/blob/'
+            'href="https://github.com/BramVanroy/bcql-py/blob/'
             'v0.3.0/src/bcql_py/parser/parser.py#L10-L20"'
         ) in rendered
 
@@ -66,7 +66,7 @@ class TestSourceLinkRewriting:
         rendered = _HOOKS.on_page_content(html, config={"repo_url": _REPO_URL})
 
         assert (
-            'href="https://github.com/BramVanroy/bcql_py/blob/'
+            'href="https://github.com/BramVanroy/bcql-py/blob/'
             'main/src/bcql_py/models/base.py#L1-L2"'
         ) in rendered
 

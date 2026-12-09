@@ -15,12 +15,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       # Check out gh-pages into a sub-directory named like the Pages base path
-      # (/bcql_py/), so that root-relative links such as
-      # /bcql_py/latest/... resolve via --root-dir.
+      # (/bcql-py/), so that root-relative links such as
+      # /bcql-py/latest/... resolve via --root-dir.
       - uses: actions/checkout@v7.0.1
         with:
           ref: gh-pages
-          path: bcql_py
+          path: bcql-py
           persist-credentials: false
 
       - name: Restore lychee cache
@@ -42,7 +42,7 @@ jobs:
             --cache
             --no-progress
             --root-dir ${{ github.workspace }}
-            'bcql_py/latest/**/*.html'
+            'bcql-py/latest/**/*.html'
 
       - name: Save lychee cache
         if: always()

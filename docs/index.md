@@ -15,7 +15,7 @@ To get started, you can check out:
 - [A Quickstart guide](quickstart.md)
 - `bcql_py` and BCQL general [guides](guides/index.md)
 - The full [API reference](api/top_level.md)
-- [Python code examples](https://github.com/BramVanroy/bcql_py/tree/main/examples)
+- [Python code examples](https://github.com/BramVanroy/bcql-py/tree/main/examples)
 - A [Gradio demo](https://huggingface.co/spaces/BramVanroy/bcql_py_validation)
 
 ## Features
@@ -45,19 +45,19 @@ To get started, you can check out:
 ## Installation
 
 ```bash
-pip install bcql_py
+pip install bcql-py
 ```
 
 Or with [uv](https://docs.astral.sh/uv/):
 
 ```bash
-uv add bcql_py
+uv add bcql-py
 ```
 
 ## Try the Demo
 
 A small Gradio app under
-[`app/`](https://github.com/BramVanroy/bcql_py/tree/main/app) lets you paste a
+[`app/`](https://github.com/BramVanroy/bcql-py/tree/main/app) lets you paste a
 BCQL query, pick or build a `CorpusSpec`, and inspect parse and validation
 results. The hosted demo runs on Hugging Face Spaces at
 [BramVanroy/bcql_py_validation](https://huggingface.co/spaces/BramVanroy/bcql_py_validation).
@@ -74,8 +74,8 @@ uv run python app/app.py
 Clone and set up the project:
 
 ```bash
-git clone https://github.com/BramVanroy/bcql_py.git
-cd bcql_py
+git clone https://github.com/BramVanroy/bcql-py.git
+cd bcql-py
 uv sync --dev
 ```
 

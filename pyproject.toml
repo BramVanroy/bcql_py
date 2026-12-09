@@ -1,5 +1,5 @@
 [project]
-name = "bcql_py"
+name = "bcql-py"
 dynamic = ["version"]
 description = "A Python parser for Blacklab Corpus Query Language"
 readme = "README.md"
@@ -64,10 +64,10 @@ addopts = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/BramVanroy/bcql_py"
-Documentation = "https://bramvanroy.github.io/bcql_py/"
-Issues = "https://github.com/BramVanroy/bcql_py/issues"
-Repository = "https://github.com/BramVanroy/bcql_py.git"
+Homepage = "https://github.com/BramVanroy/bcql-py"
+Documentation = "https://bramvanroy.github.io/bcql-py/"
+Issues = "https://github.com/BramVanroy/bcql-py/issues"
+Repository = "https://github.com/BramVanroy/bcql-py.git"
 
 [build-system]
 requires = ["hatchling", "hatch-vcs"]
