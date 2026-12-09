@@ -13,7 +13,7 @@ short_description: Validate BlackLab Corpus Query Language queries.
 
 # BCQL Validator (Gradio demo)
 
-A small Gradio app that demonstrates [`bcql_py`](https://github.com/BramVanroy/bcql_py):
+A small Gradio app that demonstrates [`bcql_py`](https://github.com/BramVanroy/bcql-py):
 parse a BCQL query, validate it against a built-in or custom `CorpusSpec`, and
 inspect the resulting AST.
 

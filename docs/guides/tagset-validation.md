@@ -20,7 +20,7 @@ This guide walks through:
 4. How to compose specs (extend / merge) and use the bundled presets.
 
 For a runnable, copy-pasteable end-to-end example, see
-[examples/validation.py](https://github.com/BramVanroy/bcql_py/blob/main/examples/validation.py).
+[examples/validation.py](https://github.com/BramVanroy/bcql-py/blob/main/examples/validation.py).
 
 ---
 

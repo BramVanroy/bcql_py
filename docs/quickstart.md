@@ -8,9 +8,9 @@ hide:
 ## Install
 
 ```bash
-pip install bcql_py
+pip install bcql-py
 # or:
-uv add bcql_py
+uv add bcql-py
 ```
 
 ## Parse a query
@@ -93,4 +93,4 @@ for tok in tokens:
 ## Next steps
 
 - [Guides](guides/index.md): a number of guides related to this library specifically and BCQL in general.
-- [Example scripts](https://github.com/BramVanroy/bcql_py/tree/main/examples).
+- [Example scripts](https://github.com/BramVanroy/bcql-py/tree/main/examples).

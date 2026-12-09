@@ -8,19 +8,19 @@ Important notes:
 
 ## Docs
 
-- [Quickstart](https://bramvanroy.github.io/bcql_py/quickstart/): Install, parse your first query, inspect AST, and serialize back to BCQL.
-- [AST and parser design](https://bramvanroy.github.io/bcql_py/guides/ast-design/): How to reason about the internals of bcql_py without reading every model and parser method. Useful to get a high-level idea of the inner workings of the parse.
-- [Tagset validation](https://bramvanroy.github.io/bcql_py/guides/tagset-validation/): Semantic validation, creating your own corpus specification to validate against, understanding error reporting of corpus specification errors.
-- [LLM workflows](https://bramvanroy.github.io/bcql_py/guides/llm-workflows/): Agent retry loops using BCQLSyntaxError with caret-annotated feedback.
-- [BCQL cheatsheet](https://bramvanroy.github.io/bcql_py/guides/cheatsheet/): A minimal cheat sheet for supported BCQL constructions.
-- [API reference](https://bramvanroy.github.io/bcql_py/api/top_level/): Public Python API for parse, exceptions, models, parser internals, and validation.
+- [Quickstart](https://bramvanroy.github.io/bcql-py/quickstart/): Install, parse your first query, inspect AST, and serialize back to BCQL.
+- [AST and parser design](https://bramvanroy.github.io/bcql-py/guides/ast-design/): How to reason about the internals of bcql_py without reading every model and parser method. Useful to get a high-level idea of the inner workings of the parse.
+- [Tagset validation](https://bramvanroy.github.io/bcql-py/guides/tagset-validation/): Semantic validation, creating your own corpus specification to validate against, understanding error reporting of corpus specification errors.
+- [LLM workflows](https://bramvanroy.github.io/bcql-py/guides/llm-workflows/): Agent retry loops using BCQLSyntaxError with caret-annotated feedback.
+- [BCQL cheatsheet](https://bramvanroy.github.io/bcql-py/guides/cheatsheet/): A minimal cheat sheet for supported BCQL constructions.
+- [API reference](https://bramvanroy.github.io/bcql-py/api/top_level/): Public Python API for parse, exceptions, models, parser internals, and validation.
 
 ## Examples
 
-- [examples/basics.py](https://raw.githubusercontent.com/BramVanroy/bcql_py/refs/heads/main/examples/basics.py): Core parse -> inspect -> to_bcql workflow.
-- [examples/llm_agentic_workflow.py](https://raw.githubusercontent.com/BramVanroy/bcql_py/refs/heads/main/examples/llm_agentic_workflow.py): Minimal LLM generation loop within a feedback loop.
-- [examples/validation.py](https://github.com/BramVanroy/bcql_py/blob/main/examples/validation.py): CorpusSpec-driven semantic validation.
-- [examples/serialization.py](https://github.com/BramVanroy/bcql_py/blob/main/examples/serialization.py): Serializing BCQL queries to and from string/AST/JSON.
+- [examples/basics.py](https://raw.githubusercontent.com/BramVanroy/bcql-py/refs/heads/main/examples/basics.py): Core parse -> inspect -> to_bcql workflow.
+- [examples/llm_agentic_workflow.py](https://raw.githubusercontent.com/BramVanroy/bcql-py/refs/heads/main/examples/llm_agentic_workflow.py): Minimal LLM generation loop within a feedback loop.
+- [examples/validation.py](https://github.com/BramVanroy/bcql-py/blob/main/examples/validation.py): CorpusSpec-driven semantic validation.
+- [examples/serialization.py](https://github.com/BramVanroy/bcql-py/blob/main/examples/serialization.py): Serializing BCQL queries to and from string/AST/JSON.
 
 ## Blacklab guides on writing BCQL queries
 

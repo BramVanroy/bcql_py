@@ -14,7 +14,7 @@ exclude = [
   # Badges and pages that only exist after the first release/deploy.
   '^https://img\.shields\.io/',
   '^https://badge\.fury\.io/',
-  '^https://codecov\.io/gh/BramVanroy/bcql_py',
-  '^https://pypi\.org/project/bcql_py',
-  '^https://BramVanroy\.github\.io/bcql_py',
+  '^https://codecov\.io/gh/BramVanroy/bcql-py',
+  '^https://pypi\.org/project/bcql-py',
+  '^https://BramVanroy\.github\.io/bcql-py',
 ]

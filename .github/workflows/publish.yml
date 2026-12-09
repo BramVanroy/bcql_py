@@ -37,7 +37,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: release
-      url: https://pypi.org/project/bcql_py/
+      url: https://pypi.org/project/bcql-py/
     permissions:
       # Trusted publishing (OIDC) and PEP 740 attestations.
       id-token: write

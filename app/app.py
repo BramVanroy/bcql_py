@@ -359,7 +359,7 @@ INTRO_HTML = """
   <h1>BCQL Validator</h1>
   <p>Parse and validate <strong><a href="https://blacklab.ivdnt.org/" target="_blank">BlackLab</a></strong>
   Corpus Query Language queries with
-  <strong><a href="https://bramvanroy.github.io/bcql_py/" target="_blank"><code>bcql_py</code></a></strong></p>
+  <strong><a href="https://bramvanroy.github.io/bcql-py/" target="_blank"><code>bcql_py</code></a></strong></p>
 </div>
 """
 
@@ -380,9 +380,9 @@ When parsing or validation fails, the error message points at the offending
 position in the query: useful both for humans and for LLM-driven feedback
 loops.
 
-**Links:** [GitHub](https://github.com/BramVanroy/bcql_py) ·
-[Documentation](https://bramvanroy.github.io/bcql_py/) ·
-[BCQL cheatsheet](https://bramvanroy.github.io/bcql_py/guides/cheatsheet/)
+**Links:** [GitHub](https://github.com/BramVanroy/bcql-py) ·
+[Documentation](https://bramvanroy.github.io/bcql-py/) ·
+[BCQL cheatsheet](https://bramvanroy.github.io/bcql-py/guides/cheatsheet/)
 """
 
 with gr.Blocks(
@@ -510,7 +510,7 @@ with gr.Blocks(
 
     gr.HTML(
         '<div class="bcql-footer">Built with '
-        '<a href="https://bramvanroy.github.io/bcql_py/">bcql_py</a> · '
+        '<a href="https://bramvanroy.github.io/bcql-py/">bcql_py</a> · '
         '<a href="https://gradio.app/">Gradio</a></div>'
     )
 

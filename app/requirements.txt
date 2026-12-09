@@ -1,1 +1,1 @@
-bcql_py @ git+https://github.com/BramVanroy/bcql_py.git
+bcql-py @ git+https://github.com/BramVanroy/bcql-py.git
